@@ -1,0 +1,6 @@
+Flask
+flask-cors
+face-recognition
+numpy
+Pillow
+gunicorn
